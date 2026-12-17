@@ -30,3 +30,5 @@
 - **PR #93** (2026-12-17 11:27): chore: record integration test verification checklist (PR #93)
 
 - **PR #94** (2026-12-17 11:27): fix: guard against null payload fields during serialization (PR #94)
+
+- **PR #99**: docs: update architecture decision record for state flow (PR #99)
