@@ -12,3 +12,5 @@
 - **PR #83**: chore: record integration test verification checklist (PR #83)
 
 - **PR #85** (2026-12-17 11:25): docs: expand setup notes and environment configuration details (PR #85)
+
+- **PR #84**: fix: guard against null payload fields during serialization (PR #84)
