@@ -1,2 +1,2 @@
 # Review note 20
-Open PR 20 for Code-Sync.
+Open PR 20 for project-graph.
