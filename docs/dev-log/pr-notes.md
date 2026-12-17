@@ -16,3 +16,5 @@
 - **PR #86** (2026-12-17 11:25): perf: note query optimization benchmarks for list endpoints (PR #86)
 
 - **PR #87** (2026-12-17 11:25): test: add regression test scenario notes for pagination (PR #87)
+
+- **PR #88** (2026-12-17 11:26): refactor: standardize module configuration defaults (PR #88)
