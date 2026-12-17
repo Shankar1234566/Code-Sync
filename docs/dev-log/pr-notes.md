@@ -24,3 +24,7 @@
 - **PR #90** (2026-12-17 11:26): chore: review dependency audit and lockfile notes (PR #90)
 
 - **PR #91** (2026-12-17 11:26): refactor: tighten input validation edge cases in core handler (PR #91)
+
+- **PR #92** (2026-12-17 11:26): feat: document API response schema and error codes (PR #92)
+
+- **PR #95**: docs: expand setup notes and environment configuration details (PR #95)
