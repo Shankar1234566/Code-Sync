@@ -36,3 +36,5 @@
 - **PR #100**: chore: review dependency audit and lockfile notes (PR #100)
 
 - **PR #96** (2026-12-17 11:27): perf: note query optimization benchmarks for list endpoints (PR #96)
+
+- **PR #103**: chore: record integration test verification checklist (PR #103)
