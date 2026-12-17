@@ -20,3 +20,5 @@
 - **PR #88** (2026-12-17 11:26): refactor: standardize module configuration defaults (PR #88)
 
 - **PR #89** (2026-12-17 11:26): docs: update architecture decision record for state flow (PR #89)
+
+- **PR #91**: refactor: tighten input validation edge cases in core handler (PR #91)
