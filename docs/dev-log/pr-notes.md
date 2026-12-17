@@ -18,3 +18,7 @@
 - **PR #87** (2026-12-17 11:25): test: add regression test scenario notes for pagination (PR #87)
 
 - **PR #88** (2026-12-17 11:26): refactor: standardize module configuration defaults (PR #88)
+
+- **PR #89** (2026-12-17 11:26): docs: update architecture decision record for state flow (PR #89)
+
+- **PR #90** (2026-12-17 11:26): chore: review dependency audit and lockfile notes (PR #90)
