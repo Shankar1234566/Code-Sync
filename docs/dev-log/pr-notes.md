@@ -14,3 +14,5 @@
 - **PR #85** (2026-12-17 11:25): docs: expand setup notes and environment configuration details (PR #85)
 
 - **PR #86** (2026-12-17 11:25): perf: note query optimization benchmarks for list endpoints (PR #86)
+
+- **PR #86**: perf: note query optimization benchmarks for list endpoints (PR #86)
