@@ -34,3 +34,5 @@
 - **PR #95** (2026-12-17 11:27): docs: expand setup notes and environment configuration details (PR #95)
 
 - **PR #100**: chore: review dependency audit and lockfile notes (PR #100)
+
+- **PR #96** (2026-12-17 11:27): perf: note query optimization benchmarks for list endpoints (PR #96)
