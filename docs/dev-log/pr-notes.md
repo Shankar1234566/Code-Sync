@@ -6,3 +6,5 @@
 - **PR #81** (2026-12-17 11:24): refactor: tighten input validation edge cases in core handler (PR #81)
 
 - **PR #82** (2026-12-17 11:24): feat: document API response schema and error codes (PR #82)
+
+- **PR #84** (2026-12-17 11:25): fix: guard against null payload fields during serialization (PR #84)
