@@ -32,3 +32,5 @@
 - **PR #94** (2026-12-17 11:27): fix: guard against null payload fields during serialization (PR #94)
 
 - **PR #95** (2026-12-17 11:27): docs: expand setup notes and environment configuration details (PR #95)
+
+- **PR #102**: feat: document API response schema and error codes (PR #102)
