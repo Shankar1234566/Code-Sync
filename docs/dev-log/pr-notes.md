@@ -22,3 +22,5 @@
 - **PR #89** (2026-12-17 11:26): docs: update architecture decision record for state flow (PR #89)
 
 - **PR #90** (2026-12-17 11:26): chore: review dependency audit and lockfile notes (PR #90)
+
+- **PR #92**: feat: document API response schema and error codes (PR #92)
