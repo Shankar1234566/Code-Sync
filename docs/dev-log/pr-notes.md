@@ -4,3 +4,5 @@
 - **PR #80** (2026-12-17 11:24): chore: review dependency audit and lockfile notes (PR #80)
 
 - **PR #81** (2026-12-17 11:24): refactor: tighten input validation edge cases in core handler (PR #81)
+
+- **PR #80**: chore: review dependency audit and lockfile notes (PR #80)
