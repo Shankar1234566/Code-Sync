@@ -28,3 +28,5 @@
 - **PR #92** (2026-12-17 11:26): feat: document API response schema and error codes (PR #92)
 
 - **PR #93** (2026-12-17 11:27): chore: record integration test verification checklist (PR #93)
+
+- **PR #97**: test: add regression test scenario notes for pagination (PR #97)
