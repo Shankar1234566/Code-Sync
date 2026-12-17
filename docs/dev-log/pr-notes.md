@@ -26,3 +26,5 @@
 - **PR #91** (2026-12-17 11:26): refactor: tighten input validation edge cases in core handler (PR #91)
 
 - **PR #92** (2026-12-17 11:26): feat: document API response schema and error codes (PR #92)
+
+- **PR #96**: perf: note query optimization benchmarks for list endpoints (PR #96)
