@@ -8,3 +8,7 @@
 - **PR #82** (2026-12-17 11:24): feat: document API response schema and error codes (PR #82)
 
 - **PR #81**: refactor: tighten input validation edge cases in core handler (PR #81)
+
+- **PR #83**: chore: record integration test verification checklist (PR #83)
+
+- **PR #85** (2026-12-17 11:25): docs: expand setup notes and environment configuration details (PR #85)
